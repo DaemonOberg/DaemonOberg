@@ -1,37 +1,70 @@
-# Hi there!👋 I'm Daemon Öberg
+# Hi there! 👋 I'm Daemon Öberg
 
-🎓 **DevOps Engineering Student | Learning Python & Automation**
+🎓 **DevOps Engineering Student**
 
-I'm currently studying to become a DevOps Engineer.
+I'm interested in technology, problem-solving, and understanding how different systems work together.
 
-I'm still developing my programming skills, particularly in Python, and gaining hands-on experience through school projects.
+I enjoy learning new things, exploring new technologies, and developing my skills through practical experience.
 
-I'm interested in automation, infrastructure, cloud technologies, and understanding how different systems work together.
+My goal is to continuously grow both personally and professionally while building a career in DevOps Engineering.
 
 ## 🛠️ Technologies I've Worked With
 
 **Programming**
-- Python (learning)
-- HTML & CSS (learning)
+
+- Python (Beginner)
+- Java (Learning)
+- HTML & CSS (Beginner)
 
 **Web Development & APIs**
+
 - Flask
 - Jinja2
 - Bootstrap
 - REST APIs
 - Requests
 - JSON
+- OpenAPI
 
 **Tools**
+
 - Git & GitHub
+- GitHub Projects
+- Miro
 - Visual Studio Code
 - Ruff
 - Python Virtual Environments
 - Pytest
+- Markdown
 
-**Data**
+**Databases**
+
+- SQL (Beginner)
+- PostgreSQL (Beginner)
+- pgAdmin 4
+- Relational databases
+
+**Data & Visualization**
+
 - Pandas
 - CSV
+- Plotly
+
+## 🤝 Agile Development & Project Management
+
+Through collaborative school projects, I've gained practical experience with:
+
+- Agile methodologies
+- Scrum and Kanban
+- Product Owner responsibilities
+- Scrum Master responsibilities
+- Product Backlog management
+- User stories and acceptance criteria
+- GitHub Issues and Sub-issues
+- Iterative development
+- Team collaboration
+- Technical documentation
+- Testing and validation
 
 ## ⭐ My Favorite Project
 
@@ -42,6 +75,7 @@ A Flask-based weather application built during my programming studies.
 This is my favorite project so far because it gave me the opportunity to challenge myself and improve my understanding of Python, API integration, error handling, and automated testing.
 
 **Key features:**
+
 - Current weather and three-day forecasts for five Swedish cities
 - Interactive temperature charts using Plotly
 - Weather data from the Open-Meteo API
@@ -51,27 +85,52 @@ This is my favorite project so far because it gave me the opportunity to challen
 
 **Technologies:** Python, Flask, Jinja2, Requests, Plotly, pytest, HTML & CSS
 
----
-
 ## 🚀 Other Projects
 
-### ⚡ Electricity Price Tracker
+### 🏛️ [Silverguiden](https://github.com/DaemonOberg/Silverguiden)
 
-A Flask web application that retrieves and displays Swedish electricity prices from a public API.
+A Flask-based team project developed using agile methodologies during my studies.
 
-### 🔌 Python API Client
+The application converts historical Swedish coin denominations from 1525 and 1790 and calculates silver weight, metal value, and collector value.
 
-A Python client that retrieves electricity prices, handles common errors, and saves the results to a CSV file.
+**Project status:** In development
+
+**My contributions:**
+
+- Historical coin conversion for the 1525 and 1790 coin systems
+- Silver content data modeling
+- Implementation of metal value calculations
+- Manual functional and regression testing
+- Input validation and error handling
+- Debugging and code improvements
+- External API research, verification, and documentation
+- Product Owner and Scrum Master responsibilities
+- Product Backlog creation and management
+- User stories, sub-issues, and acceptance criteria
+- Agile project planning using GitHub Projects
+- Task prioritization and team coordination
+- Project documentation and role reflections
+
+**Technologies:** Python, Flask, Jinja2, HTML & CSS, Git & GitHub
+
+**Project methodologies:** Scrum and Kanban
 
 ## 📚 My Learning Journey
 
 I'm currently focusing on:
-- Improving my Python fundamentals
+
+- Further developing my Python skills
+- Applying my database knowledge
 - Understanding APIs and HTTP communication
-- Learning to debug and handle errors
 - Writing cleaner and more structured code
+- Improving my testing and validation skills
+- Developing my understanding of agile methodologies
+- Improving team collaboration and project management skills
+- Preparing for Java programming
 - Building a foundation for DevOps engineering
 
 ## 🎯 My Goal
 
 To become a DevOps Engineer and gradually develop my knowledge of Linux, automation, CI/CD, containers, and cloud infrastructure.
+
+I'm looking forward to combining my programming skills with infrastructure, automation, and collaborative software development.
